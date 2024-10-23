@@ -4,21 +4,6 @@
  JTTC: Java Type system is Turing Complete
  ---
 
-<!-- TOC -->
-  * [JTTC: Java Type system is Turing Complete](#jttc-java-type-system-is-turing-complete)
-  * [Turing Machines to Java Generics](#turing-machines-to-java-generics)
-  * [Definition of Turing machine](#definition-of-turing-machine)
-  * [Installation](#installation)
-  * [Usage](#usage)
-  * [Examples](#examples)
-    * [BAB](#bab)
-    * [Infinite](#infinite)
-    * [Palindrome](#palindrome)
-    * [Eq](#eq)
-  * [References](#references)
-* [TODO](#todo)
-<!-- TOC -->
-
 ## [Repo](https://github.com/j-mayoral/JTTC)
 
 ## Turing Machines to Java Generics
