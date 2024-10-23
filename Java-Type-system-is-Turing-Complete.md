@@ -1,9 +1,6 @@
 
 ![turing-machine](https://github.com/user-attachments/assets/6561823c-df9d-4d5b-adc0-ea558ba16762)
 
- JTTC: Java Type system is Turing Complete
- ---
-
 ## [Repo](https://github.com/j-mayoral/JTTC)
 
 ## Turing Machines to Java Generics
