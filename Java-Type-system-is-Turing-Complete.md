@@ -24,7 +24,7 @@
 ## Turing Machines to Java Generics
 
 The present project is a _toy_ that implements the ideas of the
-paper [java generics are turing complete](doc/java-generics-are-turing-complete.pdf).
+paper [java generics are turing complete](https://github.com/j-mayoral/JTTC/blob/main/doc/java-generics-are-turing-complete.pdf).
 Essentially, it takes the definition of a Turing machine and generates a set of
 interfaces and methods that emulate the machine and its alphabet, respectively.
 Thus, we have:
@@ -100,7 +100,7 @@ BAB {
 As a detail, it is important that the names used: machine name,
 states and symbols are names that Java can accept.
 
-Check these other examples [here](examples).
+Check these other examples [here](https://github.com/j-mayoral/JTTC/tree/main/examples).
 
 ## Installation
 
@@ -152,7 +152,7 @@ There is also a `help` option:
 
 ## Examples
 
-In [this folder](examples) we have some definitions to play with.
+In [this folder](https://github.com/j-mayoral/JTTC/tree/main/examples) we have some definitions to play with.
 
 ### BAB
 
@@ -295,8 +295,8 @@ Just note that we need to increase the memory for it to compile smoothly.
 
 ## References
 
-- [java generics are turing complete](doc/java-generics-are-turing-complete.pdf)
-- [subtyping variance](doc/subtyping-variance.pdf)
+- [java generics are turing complete](https://github.com/j-mayoral/JTTC/blob/main/doc/java-generics-are-turing-complete.pdf)
+- [subtyping variance](https://github.com/j-mayoral/JTTC/blob/main/doc/subtyping-variance.pdf)
 
 ----
 
