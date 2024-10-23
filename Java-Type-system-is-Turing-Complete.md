@@ -1,7 +1,9 @@
 
 ![turing-machine](https://github.com/user-attachments/assets/6561823c-df9d-4d5b-adc0-ea558ba16762)
 
-## [Repo](https://github.com/j-mayoral/JTTC)
+## Repo
+
+Check the [repo](https://github.com/j-mayoral/JTTC) and start playing!!! 
 
 ## Turing Machines to Java Generics
 
